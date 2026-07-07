@@ -1,0 +1,9 @@
+customtkinter
+easyocr
+opencv-python-headless
+mss
+numpy
+Pillow
+discord-webhook
+psutil
+pyinstaller

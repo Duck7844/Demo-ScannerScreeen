@@ -1,0 +1,25 @@
+{
+  "webhook_url": "https://discord.com/api/webhooks/1378165635443462164/1-qcBEOXBc0RWI6NNVVZzNk64VTx82TDHukhnaWxegjPTboC1ioZI9OrI3LnLL9gKwmb",
+  "keywords": [
+    "Legendary",
+    "Secret",
+    "Mythic"
+  ],
+  "scan_speed_ms": 500,
+  "skip_frames": 3,
+  "scan_area": {
+    "mode": "fullscreen"
+  },
+  "cooldown_seconds": 10,
+  "screenshot_mode": "full",
+  "startup": {
+    "run_on_start": false,
+    "minimize_to_tray": true,
+    "start_minimized": false
+  },
+  "theme": "dark",
+  "window_position": {
+    "x": 100,
+    "y": 100
+  }
+}
