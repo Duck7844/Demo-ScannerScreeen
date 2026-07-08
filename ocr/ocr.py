@@ -1,7 +1,7 @@
 """OCR wrapper using EasyOCR."""
 from __future__ import annotations
 
-from typing import List
+from typing import List, Tuple
 
 import numpy as np
 
@@ -28,15 +28,30 @@ class OCRWrapper:
         except Exception:
             self._reader = None
 
-    def read_text(self, image: np.ndarray) -> str:
-        """Return concatenated text found in image."""
+    def read_words(self, image: np.ndarray) -> List[str]:
+        """Return individual words found in image."""
         if self._reader is None:
             self._init_reader()
         if self._reader is None:
-            return ""
+            return []
         try:
-            results = self._reader.readtext(image)
-            texts = [r[1] for r in results]
-            return " ".join(texts)
+            results = self._reader.readtext(
+                image,
+                detail=1,
+                contrast_ths=0.05,
+                adjust_contrast=0.7,
+                filter_ths=0.003,
+                ycenter_ths=0.5,
+                height_ths=0.5,
+                width_ths=0.5,
+                add_margin=0.1,
+                mag_ratio=1.5,
+            )
+            return [r[1] for r in results]
         except Exception:
-            return ""
+            return []
+
+    def read_text(self, image: np.ndarray) -> str:
+        """Return concatenated text found in image."""
+        words = self.read_words(image)
+        return " ".join(words)

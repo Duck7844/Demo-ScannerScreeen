@@ -1,12 +1,10 @@
 {
   "webhook_url": "https://discord.com/api/webhooks/1378165635443462164/1-qcBEOXBc0RWI6NNVVZzNk64VTx82TDHukhnaWxegjPTboC1ioZI9OrI3LnLL9gKwmb",
   "keywords": [
-    "Legendary",
-    "Secret",
-    "Mythic"
+    "You lost on Floor"
   ],
   "scan_speed_ms": 500,
-  "skip_frames": 3,
+  "skip_frames": 1,
   "scan_area": {
     "mode": "fullscreen"
   },

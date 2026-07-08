@@ -6,11 +6,13 @@ import threading
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Optional, Tuple, Pattern
 
 import cv2
+import difflib
 import mss
 import numpy as np
+import re
 
 from ocr.ocr import OCRWrapper
 from discord.webhook import DiscordSender
@@ -93,37 +95,135 @@ class Scanner:
             return img[..., :3], region
 
     def _preprocess(self, img: np.ndarray) -> np.ndarray:
-        """Minimal preprocessing for EasyOCR - convert to grayscale and resize."""
+        """Enhance image quality before OCR."""
         if len(img.shape) == 3 and img.shape[2] >= 3:
-            # BGR to grayscale
             gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
         elif len(img.shape) == 3 and img.shape[2] == 4:
-            # BGRA to grayscale
             gray = cv2.cvtColor(img, cv2.COLOR_BGRA2GRAY)
         else:
             gray = img
-        
-        # Resize to max 800px for speed (OCR doesn't need full resolution)
+
         h, w = gray.shape[:2]
-        if max(h, w) > 800:
-            scale = 800.0 / max(h, w)
-            gray = cv2.resize(gray, (int(w * scale), int(h * scale)), interpolation=cv2.INTER_AREA)
-        
-        return gray
+        # Upscale small regions to improve recognition
+        if max(h, w) < 600:
+            scale = 600.0 / max(h, w)
+            gray = cv2.resize(gray, (int(w * scale), int(h * scale)), interpolation=cv2.INTER_LINEAR)
+            h, w = gray.shape[:2]
+
+        # Normalize contrast and reduce noise
+        clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
+        enhanced = clahe.apply(gray)
+        blurred = cv2.GaussianBlur(enhanced, (3, 3), 0)
+
+        # Apply threshold only if the image is already moderately well-textured
+        _, thresh = cv2.threshold(blurred, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+        return thresh
 
 
-    def _matches(self, text: str) -> List[str]:
-        if self.ignore_space:
-            text = text.replace(" ", "")
+    _OCR_CONFUSION_MAP = str.maketrans({
+        "0": "o",
+        "1": "i",
+        "2": "z",
+        "3": "e",
+        "4": "a",
+        "5": "s",
+        "6": "g",
+        "7": "t",
+        "8": "b",
+        "9": "g",
+        "$": "s",
+        "@": "a",
+        "|": "i",
+        "!": "i",
+        "l": "i",
+        "I": "i",
+    })
+
+    def _build_matchers(self) -> List[Tuple[str, Pattern[str]]]:
+        matchers: List[Tuple[str, Pattern[str]]] = []
+        for keyword in self.keywords:
+            normalized = keyword.strip()
+            if not normalized:
+                continue
+            if normalized.startswith("/") and normalized.endswith("/"):
+                try:
+                    pattern = re.compile(normalized[1:-1], re.IGNORECASE if self.ignore_case else 0)
+                    matchers.append((keyword, pattern))
+                    continue
+                except re.error:
+                    pass
+            normalized = self._normalize_text(normalized)
+            escaped = re.escape(normalized)
+            pattern = re.compile(escaped)
+            matchers.append((keyword, pattern))
+        return matchers
+
+    def _normalize_text(self, text: str) -> str:
         if self.ignore_case:
             text = text.lower()
-            keywords = [k.lower().replace(" ", "") if self.ignore_space else k.lower() for k in self.keywords]
+        if self.ignore_space:
+            text = re.sub(r"[^0-9a-zA-Z]", "", text)
         else:
-            keywords = [k.replace(" ", "") if self.ignore_space else k for k in self.keywords]
+            text = re.sub(r"[^0-9a-zA-Z ]", "", text)
+            text = " ".join(text.split())
+        return text.translate(self._OCR_CONFUSION_MAP)
+
+    def _partial_ratio(self, s1: str, s2: str) -> float:
+        if not s1 or not s2:
+            return 0.0
+        if len(s1) <= len(s2):
+            short, long = s1, s2
+        else:
+            short, long = s2, s1
+
+        max_ratio = 0.0
+        if not short or not long:
+            return 0.0
+
+        window_size = len(short)
+        for start in range(0, max(1, len(long) - window_size + 1)):
+            substring = long[start : start + window_size]
+            ratio = difflib.SequenceMatcher(None, short, substring).ratio()
+            if ratio > max_ratio:
+                max_ratio = ratio
+            if max_ratio >= 0.95:
+                return max_ratio
+        return max_ratio
+
+    def _similar_enough(self, keyword: str, text_segment: str) -> bool:
+        if not keyword or not text_segment:
+            return False
+
+        ratio = difflib.SequenceMatcher(None, keyword, text_segment).ratio()
+        partial = self._partial_ratio(keyword, text_segment)
+        return max(ratio, partial) >= 0.58
+
+    def _candidate_segments(self, words: List[str], max_span: int = 4) -> List[str]:
+        candidates: List[str] = []
+        for start in range(len(words)):
+            segment = ""
+            for span in range(1, min(max_span, len(words) - start) + 1):
+                if span == 1:
+                    segment = words[start]
+                else:
+                    segment += " " + words[start + span - 1]
+                candidates.append(self._normalize_text(segment))
+        return candidates
+
+    def _matches(self, text: str, words: List[str]) -> List[str]:
+        normalized_text = self._normalize_text(text)
+        matchers = self._build_matchers()
         found: List[str] = []
-        for k in keywords:
-            if k and k in text:
-                found.append(k)
+        candidates = self._candidate_segments(words)
+        for keyword, pattern in matchers:
+            if pattern.search(normalized_text):
+                found.append(keyword)
+                continue
+            normalized_keyword = self._normalize_text(keyword)
+            for segment in candidates:
+                if self._similar_enough(normalized_keyword, segment):
+                    found.append(keyword)
+                    break
         return found
 
     def _save_screenshot(self, img: np.ndarray) -> str:
@@ -162,10 +262,13 @@ class Scanner:
                 # Only OCR every Nth frame
                 if should_ocr:
                     proc = self._preprocess(img)
-                    text = self.ocr.read_text(proc)
-                    matches = self._matches(text)
-                    
+                    words = self.ocr.read_words(proc)
+                    text = " ".join(words)
+                    matches = self._matches(text, words)
+
                     # Only log on matches to reduce log spam
+                    if words:
+                        logger.info("OCR words: %s", words[:20])
                     if text:
                         logger.info("OCR text: %s", text[:200])
                     if matches:

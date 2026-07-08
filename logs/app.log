@@ -75,3 +75,229 @@
 2026-07-07 16:32:07,271 - INFO - Keyword legendary detected; discord send=True
 2026-07-07 16:32:09,125 - INFO - Keyword secret detected; discord send=True
 2026-07-07 16:32:11,447 - INFO - Keyword mythic detected; discord send=True
+2026-07-08 10:50:30,393 - INFO - Scanner started
+2026-07-08 10:50:30,445 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 10:50:30,445 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 10:50:30,525 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 10:50:37,162 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Lieaa
+2026-07-08 10:50:42,131 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Lieaa
+2026-07-08 10:50:47,993 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla Satn Edarien carule Dalnidi EadneoKadnein Gapl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu FBD@ @ DAsti Fanean Sein ran L
+2026-07-08 10:50:57,410 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla Cneate Edarien carule Dalnidi EadneoKadnein Gapl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe 6 - 0 0 Dtr DMatet Fllte Hu DAsti Fanean Sein tF Lieaae Etad
+2026-07-08 10:51:03,161 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla Satn Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu FBD@ @ DAsti Fanean Sein ran 
+2026-07-08 10:51:10,005 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla Satn Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu FBD@ @ DAsti Fanean Sein Liea
+2026-07-08 10:51:15,861 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:51:15,869 - INFO - Scanner stopped
+2026-07-08 10:51:16,536 - INFO - Scanner started
+2026-07-08 10:51:16,576 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 10:51:16,577 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 10:51:16,634 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 10:51:22,054 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:51:26,184 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at cuedtuicedsrity EadneoKadnein Gapl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet 7Tat her Det DAsti Fanean Ead Aenin Lieaae HIIIc
+2026-07-08 10:51:30,338 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Lieaa
+2026-07-08 10:51:34,670 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Lieaa
+2026-07-08 10:51:41,477 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi Iaonato Mabnen Gopl Recilicaidt Baintr Goup Lr Ietacta LltL Luxe  0 0 Dtr DMatet Fllte Hu Dea DAsti Fanean Ead Aenin Lieaae HctE
+2026-07-08 10:51:43,285 - INFO - OCR text: atcutlea Ainen benurba Eiclcut ~0
+2026-07-08 10:51:52,292 - INFO - OCR text: Tidcrtee Curdchendl UTecnCmTenn Tet Atingn  Cttae WL TenAu S Men HRONICLES Hir Ere the Elobal 10Oxet Spm avery doy Aahanalind  ELMtLAEd Uiatca @ Kettetan 57Uci [RESURRECTTED] Jbr MutaTEDI_ Jz0 SECONOS
+2026-07-08 10:51:55,367 - INFO - OCR text: Uaeetcne At Einaiaehein F4n Hina GioMeGh Daranutd Foard Heendnuetta Maattut * LHHLAN Saith intod > Ende ctont DEHC Amn Etatd Fuenlad St Fnin Eetitl
+2026-07-08 10:52:00,391 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien Larul Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Lieaae HI
+2026-07-08 10:52:04,830 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:52:09,333 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:52:13,878 - INFO - OCR text: Boa I |- * Meineen Jnetl. te[ Cneate Ke ed ouiceaSiy en Deilicaide Buaint_ Grvup Lr IAEActLaGllL Lux ALZ 6 - 0 0 [antr Dtatet FlitAft Hul D CAs 4ati S[ Faift LRae Chinnr Etefea lata HaAetaa T-Taif Hit
+2026-07-08 10:52:15,889 - INFO - Scanner stopped
+2026-07-08 10:52:18,158 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:52:26,850 - INFO - Scanner started
+2026-07-08 10:52:26,899 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 10:52:26,899 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 10:52:26,962 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 10:52:32,406 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:52:36,555 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:52:40,536 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:52:45,710 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Parilicaidt Bantr Goup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Lieaae
+2026-07-08 10:52:47,982 - INFO - OCR text: Uaeetcne At Einaiaehein F4n Hina GioMeGh Maattut * Saith intod > Aedg adb| Lelcc Senne Bur ettaitlecr[tonnz @ dltitlurimr Toeicecno Lnn odgtne St GCUCh
+2026-07-08 10:52:52,710 - INFO - OCR text: onftettdmn HmGna deeni Tr irark= T Thetcincla at Edarien carule Dalnidi EadneoKadnein Gapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Liea
+2026-07-08 10:52:56,338 - INFO - OCR text: onftettdmn HmGnan Thelcinclai at Edarien carule Dalnidi #iaod Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe  6 - 0 0 Dtr DMatet Fllte Hu Det DAsti Fanean Ead Aenin Lieaae Dnk Atedea aca Halenta n-Iein
+2026-07-08 10:53:00,570 - INFO - OCR text: HarauSuo onftettdmn HmGna Glalcor irark= T Thetcincla Satn Deae [tean KEiEalecjannaazlez ALZ 6 - 0 0 I8 W 0 @ Sein nae dinn [Dsienu MaeletOCA Eraeais"pdin Kaeettalt Hennnnan Hulete Stoen ~DieuHeaDioed
+2026-07-08 10:53:08,886 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez ALZ 6 - 0 0 FBD@ @ Fanean Sein tF Ene  dine [Dsienu Etad MaeletOCA Eraeais"pdin Kaeettalt Hulete Dodten  ittinuee nn
+2026-07-08 10:53:11,398 - INFO - OCR text: Uaeetcne At Einaiaehein F4n Sestcmni DDEA Ahe Hina GioMeGh Maattut * fsi fineht] Daranutd Foard Ende ConKIA DEHC anJa Nerooc Analtfn Teant St GCUCh 7 €
+2026-07-08 10:53:13,116 - INFO - OCR text: Deata At Einaiaehein F4n [tean KEiEalecjannaazlez Ene  dine [Dsienu 3 Hennnnan C EaenurdFuund K Aott Ses mmi Mtetont-eant St GCUCh ~0 Met [n
+2026-07-08 10:53:16,612 - INFO - OCR text: Deata At Einaiaehein F4n [tean KEiEalecjannaazlez Mcacorialzia FBD@ @ Hantin S[ Sein ed Ene  dine [Dsienu Etad MaeletOCA Eraeais"pdin Kaeettalt 3 Hulete Dodten  ittinuee nneeelemieuAteDiineulen LFr AA
+2026-07-08 10:53:19,772 - INFO - OCR text: Deata AtEinaiaehein F4n [tean birapd bite KEiEalecjannaazlez I8 W 0 @ Sein Ene  dine [Dsienu MaeletOCA Eraeais"pdin Kaeettalt 3 Hennnnan Hulete Stoen ~DieuHeaDioedien EK E4a MEeertet C meuttau Oathod 
+2026-07-08 10:53:22,898 - INFO - OCR text: Deae AtEinaiaehein F4n [tean birapd bite KEiEalecjannaazlez I8 W 0 @ Sein Ene  dine [Dsienu MaeletOCA Eraeais"pdin Kaeettalt 3 Hennnnan Hulete Stoen ~DieuHeaDioedien LFr AI(E MEeertet C meuttau Amn C 
+2026-07-08 10:53:25,881 - INFO - OCR text: Deae AtEinaiaehein F4n [tean birapd bite KEiEalecjannaazlez I8 W 0 @ Sein Ene  dine [Dsienu MaeletOCA Eraeais"pdin Kaeettalt 3 Hennnnan Hulete Stoen ~DieuHeaDioedien LFRAIAE MEeertet C meuttau Amn C P
+2026-07-08 10:53:28,631 - INFO - OCR text: Deata AtEinaiaehein F4n [Atat Ftaaif birapd bite CU O@ Rnscedint [DStirnu WeelatOCA Eraiais"fpdhin anettalat 3 AlEenAntal Stobon AnlstttaeDi-uedt S 0  ftutltat 8 SEafita Matet artatio AFitat N FnTuli 
+2026-07-08 10:53:31,275 - INFO - OCR text: Da AtEinaiaehein F4n [Atat Ftaaif birapd bite CU O@ Rnscedint [DStirnu WeelatOCA Eraiais"fpdhin anettalat 3 AlEenAntal Stobon AnlstttaeDi-uedt EatEli S 9  ftutltat 8 SEafita Matet artatio AFitat N FnT
+2026-07-08 10:53:33,832 - INFO - Scanner stopped
+2026-07-08 10:53:34,337 - INFO - OCR text: Deae AtEinaiaehein F4n [tean birapd bite KEiEalecjannaazlez I8 W 0 @ Sein Ene  dine [Dsienu MaeletOCA Eraeais"pdin Kaeettalt 3 Hennnnan Hulete Stoen ~DieuHeaDioedien LFr AILEMHi MEeertet C meuttau Amn
+2026-07-08 10:53:45,648 - INFO - Scanner started
+2026-07-08 10:53:45,694 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 10:53:45,694 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 10:53:45,745 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 10:53:49,786 - INFO - OCR text: Deae AtEinaiaehein F4n [tean birapd bite KEiEalecjannaazlez I8 W 0 @ Sein Ene  dine [Dsienu MaeletOCA Eraeais"pdin Kaeettalt 3 Hennnnan Hulete Stoen ~DieuHeaDioedien AN Bin MEeertet C meuttau Amn C Ph
+2026-07-08 10:53:53,523 - INFO - OCR text: Deae AtEinaiaehein F4n [tean birapd bite KEiEalecjannaazlez I8 W 0 @ Sein Ene  dine [Dsienu MaeletOCA Eraeais"pdin Kaeettalt 3 Hennnnan Hulete Stoen ~DieuHeaDioedien AHEMI1 MEeertet C meuttau Amn C Ph
+2026-07-08 10:53:58,374 - INFO - OCR text: Deata At Einaiaehein F4n [tean KEiEalecjannaazlez I8 W 0 @ Hantin Sein ea [ Ene  dine Cenln Etad eeleoaeadaathine Kaeettalt 3 Hulete 3 ulnda n Wn Mulaeee KnMetm CutLni teatlaelm artaton I a I Mt Chaec
+2026-07-08 10:54:01,187 - INFO - OCR text: HarauSuo onftettdmn HmGna Glalcor irark= T Thetcincla Satn Deae [tean KEiEalecjannaazlez ALZ 6 - 0 0 nae dinn [Dsienu Hennnnan Stoen EM Eia HacalLa@aeatnd lonbinGal PaLtn Ain ak uutreu Vr Lan Ha= Ica 
+2026-07-08 10:54:03,629 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor EEt-Ieta Thetcincla Cneate [tean KEiEalecjannaazlez nae dinn Cenln Hennnnan C Hetaa KaTona Vu doneteddctndetonddriomtes Senane eenani DAAh Hatie t eeaIa Elt Keoci4 Su
+2026-07-08 10:54:07,327 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez ALZ 6 - 0 0 FBD@ @ Fanean Sein Ene  dine [Dsienu Etad MaeletOCA Eraeais"pdin Kaeettalt Hulete Dodten  ittinuee nneee
+2026-07-08 10:54:11,163 - INFO - OCR text: HarauSuo onftettdmn HmGna Glalcor irark= T Thetcincla Satn Deae [tean KEiEalecjannaazlez ALZ 6 - 0 0 I8 W 0 @ Sein nae dinn [Dsienu MaeletOCA Eraeais"pdin Kaeettalt Hennnnan Hulete Stoen ~DieuHeaDioed
+2026-07-08 10:54:14,824 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez ALZ 6 - 0 0 FBD@ @ Fanean Sein Ene  dine [Dsienu Etad MaeletOCA Eraeais"pdin Kaeettalt Hulete Dodten  ittinuee nneee
+2026-07-08 10:54:18,350 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez ALZ 6 - 0 0 FBD@ @ Fanean Sein tF Ene  dine [Dsienu Etad MaeletOCA Eraeais"pdin Kaeettalt Hulete Dodten  ittinuee nn
+2026-07-08 10:54:22,209 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez ALZ 6 - 0 0 FBD@ @ Fanean Sein tF Ene  dine [Dsienu Etad MaeletOCA Eraeais"pdin Kaeettalt Hulete Dodten  ittinuee nn
+2026-07-08 10:54:27,063 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Cneate [tean KEiEalecjannaazlez ALZ 0 0 FBD@ @ Ft Aitit Etad Ene  dine [Dsienu Kaeettalt K Uenentt Hulete Vea Etal etit tanae Lta aLetten Dodten  
+2026-07-08 10:54:32,003 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez  0 0 FBD@ @ Ft Aitit Etad Ene  dine [Dsienu Kaeettalt Dardled Gicue Hulete UeeieinteNnniea Dodten  ittinuee nneeelem
+2026-07-08 10:54:36,638 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez  0 0 FBD@ @ Ft Aitit Etad Ene  dine [Dsienu Kaeettalt Dardled Gicue Hulete UeeieinteNnniea Dodten  ittinuee nneeelem
+2026-07-08 10:54:41,206 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez  0 0 FBD@ @ Ft Aitit Etad Ene  dine [Dsienu Kaeettalt Dardled Gicue Hulete UeeieinteNnniea Dodten  ittinuee nneeelem
+2026-07-08 10:54:46,394 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez  0 0 FBD@ @ Ft Aitit Etad Ene  dine [Dsienu Kaeettalt Dardled Gicue Hulete UeeieinteNnniea Dodten  ittinuee nneeelem
+2026-07-08 10:54:51,968 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Satn [tean KEiEalecjannaazlez  0 0 FBD@ @ Ft Aitit Etad Ene  dine [Dsienu Kaeettalt Dardled Gicue Hulete UeeieinteNnniea AadaAeeut Dodten  ittinue
+2026-07-08 10:54:56,440 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Cneate [tean KEiEalecjannaazlez  0 0 FBD@ @ Ft E Aitit tF ed  Aoenenuetater Ene  dine [Dsienu Etad Fnnt Kaeettalt Alemi_Faea4-lna =mc odu5 Dodten 
+2026-07-08 10:55:01,352 - INFO - OCR text: HarauSuo onftettdmn musiu Glalcor irark= T Thetcincla Cneate [tean KEiEalecjannaazlez  0 0 FBD@ @ Ft Aitit tF ed Aoenenuetater Ene  dine [Dsienu Etad Fnnt Kaeettalt Alemi_Faea4-lna =mc Hulete edntedra
+2026-07-08 10:55:06,805 - INFO - OCR text: EtHeed onftettdmn musiu Glalcor irark= T Thetcincla Cneate [tean KEiEalecjannaazlez  6 - 0 0 FBD@ @ Fanean Sein ed Aoenenuetater Ene  dine [Dsienu Etad Fnnt Kaeettalt Alemi_Faea4-lna =mc Hulete mlutl 
+2026-07-08 10:58:05,974 - INFO - Scanner started
+2026-07-08 10:58:06,021 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 10:58:06,021 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 10:58:06,074 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 10:58:13,795 - INFO - OCR words: ['Jo Om', 'TAinn', 'Fnt', 'Mtntie Er', 'tala Ltetlt', 'frotnMemn', 'Ackea|', 'Aeneiain', 'ele Lto] eiotci', 'Lacttolontutk, Iotlt', 'aEEinntineaned', 'AETaRn', 'Cedataet', 'Ett Clatlaat', 'Hemtt', 'Ctlatltaiee', 'Aet', 'Aalea', 'TMAnitouit', 'Tieen Tte']
+2026-07-08 10:58:13,795 - INFO - OCR text: Jo Om TAinn Fnt Mtntie Er tala Ltetlt frotnMemn Ackea| Aeneiain ele Lto] eiotci Lacttolontutk, Iotlt aEEinntineaned AETaRn Cedataet Ett Clatlaat Hemtt Ctlatltaiee Aet Aalea TMAnitouit Tieen Tte Atecia
+2026-07-08 10:58:24,517 - INFO - OCR words: ['Jo Om', 'TAinn', 'Fnt', 'Mtntie Er', 'tala Ltetlt', 'frotnMemn', 'Ackea|', 'Aeneiain', 'ele Lto] eiotci', 'Lacttolontutk, Iotlt', 'aEEinntineaned', 'AETaRn', 'Cedataet', 'Ett Clatlaat', 'Hemtt', 'Ctlatltaiee', 'Aet', 'Aalea', 'TMAnitouit', 'Tieen Tte']
+2026-07-08 10:58:24,517 - INFO - OCR text: Jo Om TAinn Fnt Mtntie Er tala Ltetlt frotnMemn Ackea| Aeneiain ele Lto] eiotci Lacttolontutk, Iotlt aEEinntineaned AETaRn Cedataet Ett Clatlaat Hemtt Ctlatltaiee Aet Aalea TMAnitouit Tieen Tte Atecia
+2026-07-08 10:58:28,994 - INFO - OCR words: ['onftettdmn', 'Misiud', 'Glalcor', 'EEt-Ieta', 'Thetcincla', 'Satn', 'cuedtuicedsrity', 'Lacnettnnnncapl', 'Pecilicaidt Baintr Gioup Lr', 'Ietacta LltL Luxe', 'ALZ', '6 - 0 0', 'Dtr', 'DMatet', 'Fllte', 'Hu', 'DAsti', 'Lieaae', 'M', 'Aun Hiedduanunadn BATLAIA ut']
+2026-07-08 10:58:28,995 - INFO - OCR text: onftettdmn Misiud Glalcor EEt-Ieta Thetcincla Satn cuedtuicedsrity Lacnettnnnncapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe ALZ 6 - 0 0 Dtr DMatet Fllte Hu DAsti Lieaae M Aun Hiedduanunadn BATLAI
+2026-07-08 10:58:37,861 - INFO - OCR words: ['onftettdmn', 'Misiud', 'deeni Tr', 'EEt-Ieta', 'Thetcincla', 'Cneate', 'cuedtuicedsrity', 'Lacnettnnnncapl', 'Pecilicaidt Baintr Gioup Lr', 'Ietacta LltL Luxe', '', 'Dtr', 'DMatet', 'Fllte', 'Hu', 'DAsti', 'Lieaae', 'M', 'Aun Hiedduanunadn BATEAAA uue', 'Dnk']
+2026-07-08 10:58:37,861 - INFO - OCR text: onftettdmn Misiud deeni Tr EEt-Ieta Thetcincla Cneate cuedtuicedsrity Lacnettnnnncapl Pecilicaidt Baintr Gioup Lr Ietacta LltL Luxe  Dtr DMatet Fllte Hu DAsti Lieaae M Aun Hiedduanunadn BATEAAA uue Dn
+2026-07-08 10:58:47,004 - INFO - OCR words: ['T Bh', 'TAinn', 'Fnt', 'Mtntie Er', 'tala Ltetlt', 'frotnMemn', 'Ackea|', 'Aeneiain', 'ele Lto] eiotci', 'Lacttolontutk, Iotlt', 'aEEinntineaned', 'AETaRn', 'Cedataet', 'Ett Clatlaat', 'Hemtt', 'Ctlatltaiee', 'Aet', 'Aalea', 'TMAnitouit', 'Tieen Tte']
+2026-07-08 10:58:47,005 - INFO - OCR text: T Bh TAinn Fnt Mtntie Er tala Ltetlt frotnMemn Ackea| Aeneiain ele Lto] eiotci Lacttolontutk, Iotlt aEEinntineaned AETaRn Cedataet Ett Clatlaat Hemtt Ctlatltaiee Aet Aalea TMAnitouit Tieen Tte Atecia 
+2026-07-08 10:58:54,078 - INFO - OCR words: ['Jo Om', 'TAinn', 'E', 'Fnt', 'Mtntie Er', 'Elerttacie', 'Da', 'Aeneiain', 'aEEinntineaned', 'AETaRn', 'MetEAiaIn', 'Cedataet', 'Keteitnt', 'Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE', 'Ctlatltaiee', 'TMAnitouit', 'Tieen Tte', 'Atecia', '{henintatnd', 'Snt[']
+2026-07-08 10:58:54,078 - INFO - OCR text: Jo Om TAinn E Fnt Mtntie Er Elerttacie Da Aeneiain aEEinntineaned AETaRn MetEAiaIn Cedataet Keteitnt Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE Ctlatltaiee TMAnitouit Tieen Tte Atecia {he
+2026-07-08 10:59:05,775 - INFO - OCR words: ['Jo Om', 'TAinn', 'E', 'Fnt', 'Mtntie Er', 'Elerttacie', 'Da', 'Aeneiain', 'aEEinntineaned', 'AETaRn', 'MetEAiaIn', 'Cedataet', 'Keteitnt', 'Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE', 'Ctlatltaiee', 'TMAnitouit', 'Tieen Tte', 'Atecia', '{henintatnd', 'Snt[']
+2026-07-08 10:59:05,776 - INFO - OCR text: Jo Om TAinn E Fnt Mtntie Er Elerttacie Da Aeneiain aEEinntineaned AETaRn MetEAiaIn Cedataet Keteitnt Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE Ctlatltaiee TMAnitouit Tieen Tte Atecia {he
+2026-07-08 10:59:05,778 - INFO - Scanner stopped
+2026-07-08 10:59:09,493 - INFO - Scanner started
+2026-07-08 10:59:09,544 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 10:59:09,545 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 10:59:09,599 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 10:59:17,156 - INFO - OCR words: ['Jo Om', 'TAinn', 'E', 'Fnt', 'Mtntie Er', 'Elerttacie', 'Da', 'Aeneiain', 'aEEinntineaned', 'AETaRn', 'MetEAiaIn', 'Cedataet', 'Keteitnt', 'Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE', 'Ctlatltaiee', 'TMAnitouit', 'Tieen Tte', 'Atecia', '{henintatnd', 'Snt[']
+2026-07-08 10:59:17,156 - INFO - OCR text: Jo Om TAinn E Fnt Mtntie Er Elerttacie Da Aeneiain aEEinntineaned AETaRn MetEAiaIn Cedataet Keteitnt Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE Ctlatltaiee TMAnitouit Tieen Tte Atecia {he
+2026-07-08 10:59:23,381 - INFO - OCR words: ['Jo Om', 'TAinn', 'E', 'Fnt', 'Mtntie Er', 'Elerttacie', 'Da', 'Aeneiain', 'aEEinntineaned', 'AETaRn', 'MetEAiaIn', 'Cedataet', 'Keteitnt', 'Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE', 'Ctlatltaiee', 'TMAnitouit', 'Tieen Tte', 'Atecia', '{henintatnd', 'Snt[']
+2026-07-08 10:59:23,381 - INFO - OCR text: Jo Om TAinn E Fnt Mtntie Er Elerttacie Da Aeneiain aEEinntineaned AETaRn MetEAiaIn Cedataet Keteitnt Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE Ctlatltaiee TMAnitouit Tieen Tte Atecia {he
+2026-07-08 10:59:29,781 - INFO - OCR words: ['Jo Om', 'TAinn', 'E', 'Fnt', 'Mtntie Er', 'Elerttacie', 'Da', 'Aeneiain', 'aEEinntineaned', 'AETaRn', 'MetEAiaIn', 'Cedataet', 'Keteitnt', 'Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE', 'Ctlatltaiee', 'TMAnitouit', 'Tieen Tte', 'Atecia', '{henintatnd', 'Snt[']
+2026-07-08 10:59:29,782 - INFO - OCR text: Jo Om TAinn E Fnt Mtntie Er Elerttacie Da Aeneiain aEEinntineaned AETaRn MetEAiaIn Cedataet Keteitnt Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE Ctlatltaiee TMAnitouit Tieen Tte Atecia {he
+2026-07-08 10:59:43,548 - INFO - OCR words: ['Jo Om', 'TAinn', 'E', 'Fnt', 'Mtntie Er', 'Elerttacie', 'Da', 'Aeneiain', 'aEEinntineaned', 'AETaRn', 'MetEAiaIn', 'Cedataet', 'Keteitnt', 'Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE', 'Ctlatltaiee', 'TMAnitouit', 'Tieen Tte', 'Atecia', '{henintatnd', 'Snt[']
+2026-07-08 10:59:43,548 - INFO - OCR text: Jo Om TAinn E Fnt Mtntie Er Elerttacie Da Aeneiain aEEinntineaned AETaRn MetEAiaIn Cedataet Keteitnt Antndmnanlenn tnattsdutaaansaentinn tca-obenrtaano taTE Ctlatltaiee TMAnitouit Tieen Tte Atecia {he
+2026-07-08 11:00:02,820 - INFO - OCR words: ['T Bh', 'TAinn', 'Fnt', 'Mtntie Er', 'tala Ltetlt', 'frotnMemn', 'Ackea|', 'Aeneiain', 'ele Lto] eiotci', 'Lacttolontutk, Iotlt', 'aEEinntineaned', 'AETaRn', 'Cedataet', 'Ett Clatlaat', 'Hemtt', 'Ctlatltaiee', 'Aet', 'Aalea', 'TMAnitouit', 'Tieen Tte']
+2026-07-08 11:00:02,821 - INFO - OCR text: T Bh TAinn Fnt Mtntie Er tala Ltetlt frotnMemn Ackea| Aeneiain ele Lto] eiotci Lacttolontutk, Iotlt aEEinntineaned AETaRn Cedataet Ett Clatlaat Hemtt Ctlatltaiee Aet Aalea TMAnitouit Tieen Tte Atecia 
+2026-07-08 11:00:22,120 - INFO - OCR words: ['T Bh', 'HAtin', 'U', 'Anet nt untnnataie E', 'Ant', 'Elerttacie', 'frotnMemn', 'Ackea|', 'ele Lto] eiotci', 'Lacttolontutk, Iotlt', 'cdtia', 'AETaRn', 'Ett Clatlaat', 'Hemtt', 'Aet', 'Aalea', 'Tieen Tte', 'Vtatt te', 'Atecia', 'Kudyane']
+2026-07-08 11:00:22,120 - INFO - OCR text: T Bh HAtin U Anet nt untnnataie E Ant Elerttacie frotnMemn Ackea| ele Lto] eiotci Lacttolontutk, Iotlt cdtia AETaRn Ett Clatlaat Hemtt Aet Aalea Tieen Tte Vtatt te Atecia Kudyane KCe  Tadetealt Aaltth
+2026-07-08 11:00:39,145 - INFO - OCR words: ['T Bh', 'HAtin', 'D', 'Stentct', 'Kepco', 'tala Ltetlt', 'Aetttet', 'frotnMemn', 'Ackea|', 'Cnoatn.', 'ele Lto] eiotci', 'Lacttolontutk, Iotlt', 'AETaRn', 'Ett Clatlaat', 'Hemtt', 'Aet', 'Aalea', 'Ceaeofn Gaute', 'Tieen Tte', 'ueue']
+2026-07-08 11:00:39,145 - INFO - OCR text: T Bh HAtin D Stentct Kepco tala Ltetlt Aetttet frotnMemn Ackea| Cnoatn. ele Lto] eiotci Lacttolontutk, Iotlt AETaRn Ett Clatlaat Hemtt Aet Aalea Ceaeofn Gaute Tieen Tte ueue Atecia Kudyane Tadetealt A
+2026-07-08 11:00:57,187 - INFO - OCR words: ['T Bh', 'HAtin', 'Atd', 'Stentct', 'F', 'Mntnan', 'Taln', 'ne', 'Kepco', 'Ann"_u', 'Aetttet', 'Cnoatn.', 'AETaRn', 'lnttadta Kaliti', 'Kaeietn', 'Leretn', 'Kaen', 'Mattl', 'Ceaeofn Gaute', 'rdlttiia']
+2026-07-08 11:00:57,187 - INFO - OCR text: T Bh HAtin Atd Stentct F Mntnan Taln ne Kepco Ann"_u Aetttet Cnoatn. AETaRn lnttadta Kaliti Kaeietn Leretn Kaen Mattl Ceaeofn Gaute rdlttiia Aieeteni Haeeeetti ntic rdittlib tntand; Heeeati-ratisie Ue
+2026-07-08 11:01:39,914 - INFO - Scanner started
+2026-07-08 11:01:39,961 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 11:01:39,961 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 11:01:40,013 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 11:01:46,773 - INFO - OCR words: ['Jo Om', 'TAinn', 'Stf', 'Trd untnannien Er', 'Mca Futah', 'Atle ttciel', 'Aatienc tinconttnuatuaeii', 'Wele_frc]iir_Netoln', 'Ackea|', 'Klettelt', '~auTuE p ttold tut , 1oJl', 'I tcttat', 'aldaa F', 'Meacatile', 'Feten', 'Adtt', 'Mieinr emtatn', 'nadIua', 'Dean', 'Aafti']
+2026-07-08 11:01:46,774 - INFO - OCR text: Jo Om TAinn Stf Trd untnannien Er Mca Futah Atle ttciel Aatienc tinconttnuatuaeii Wele_frc]iir_Netoln Ackea| Klettelt ~auTuE p ttold tut , 1oJl I tcttat aldaa F Meacatile Feten Adtt Mieinr emtatn nadI
+2026-07-08 11:01:52,117 - INFO - OCR words: ['Jo Om', 'TAinn', 'Stf', 'Trd untnannien Er', 'Mca Futah', 'Atle ttciel', 'Aatienc tinconttnuatuaeii', 'Wele_frc]iir_Netoln', 'Ackea|', 'Klettelt', '~auTuE p ttold tut , 1oJl', 'I tcttat', 'aldaa F', 'Meacatile', 'Feten', 'Adtt', 'Mieinr emtatn', 'nadIua', 'Dean', 'Aafti']
+2026-07-08 11:01:52,117 - INFO - OCR text: Jo Om TAinn Stf Trd untnannien Er Mca Futah Atle ttciel Aatienc tinconttnuatuaeii Wele_frc]iir_Netoln Ackea| Klettelt ~auTuE p ttold tut , 1oJl I tcttat aldaa F Meacatile Feten Adtt Mieinr emtatn nadI
+2026-07-08 11:01:59,873 - INFO - OCR words: ['Jo Om', 'TAinn', 'Stf', 'Trd untnannien Er', 'Mca Futah', 'Atle ttciel', 'Aatienc tinconttnuatuaeii', 'Wele_frc]iir_Netoln', 'Ackea|', 'Klettelt', '~auTuE p ttold tut , 1oJl', 'I tcttat', 'aldaa F', 'Meacatile', 'Feten', 'Adtt', 'Mieinr emtatn', 'nadIua', 'Dean', 'Aafti']
+2026-07-08 11:01:59,874 - INFO - OCR text: Jo Om TAinn Stf Trd untnannien Er Mca Futah Atle ttciel Aatienc tinconttnuatuaeii Wele_frc]iir_Netoln Ackea| Klettelt ~auTuE p ttold tut , 1oJl I tcttat aldaa F Meacatile Feten Adtt Mieinr emtatn nadI
+2026-07-08 11:02:18,136 - INFO - OCR words: ['T Bh', 'TAinn', 'Trd untnannien Er', 'Mca Futah', 'tala Ltetlt', 'Aatienc tinconttnuatuaeii', 'frotnMemn', 'Ackea|', 'ele Lto] eiotci', 'Lcttoloetuaka', 'AETaRn', 'aldaa F', 'Meacatile', 'Ett Clatlaat', 'Hemtt', 'nadIua', 'Aet', 'Aafti', 'Tieen Tte', 'Atecia']
+2026-07-08 11:02:18,136 - INFO - OCR text: T Bh TAinn Trd untnannien Er Mca Futah tala Ltetlt Aatienc tinconttnuatuaeii frotnMemn Ackea| ele Lto] eiotci Lcttoloetuaka AETaRn aldaa F Meacatile Ett Clatlaat Hemtt nadIua Aet Aafti Tieen Tte Ateci
+2026-07-08 11:02:32,773 - INFO - OCR words: ['T Bh', 'HAtin', 'Anet nt untnnataie E', 'tala Ltetlt', 'Mnlri Ftela', 'frotnMemn', 'Ackea|', 'ele Lto] eiotci', 'Lcttoloetuaka', 'AETaRn', 'Dymcjoitidziit', 'Ett Clatlaat', 'Tnot', 'Maldanatin6', 'Aet', 'Tieen Tte', 'Atecia', 'Kudyane', 'Mal pEck', 'TLteir']
+2026-07-08 11:02:32,774 - INFO - OCR text: T Bh HAtin Anet nt untnnataie E tala Ltetlt Mnlri Ftela frotnMemn Ackea| ele Lto] eiotci Lcttoloetuaka AETaRn Dymcjoitidziit Ett Clatlaat Tnot Maldanatin6 Aet Tieen Tte Atecia Kudyane Mal pEck TLteir 
+2026-07-08 11:02:47,541 - INFO - OCR words: ['T Bh', 'HAtin', 'Sttentct', 'tala Ltetlt', 'frotnMemn', 'Ackea|', 'Jotlen', 'ele Lto] eiotci', 'Lcttoloetuaka', 'AETaRn', 'Aaoiocrit:', 'taed', 'Ett Clatlaat', 'Hemtt', 'cncndeb', 'Aet', 'Tieen Tte', 'dd', 'Atecia', 'Kudyane']
+2026-07-08 11:02:47,541 - INFO - OCR text: T Bh HAtin Sttentct tala Ltetlt frotnMemn Ackea| Jotlen ele Lto] eiotci Lcttoloetuaka AETaRn Aaoiocrit: taed Ett Clatlaat Hemtt cncndeb Aet Tieen Tte dd Atecia Kudyane TLteir (~#alu purhal. Haeneeela 
+2026-07-08 11:07:26,300 - INFO - Scanner started
+2026-07-08 11:07:26,349 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 11:07:26,350 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 11:07:26,403 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 11:07:39,694 - INFO - OCR words: [':PF', 'sc nnet pY', 'MAT', 'DEMO', 'WINOOWS CR MONITORING APp DESHGN', "pt t'pr t6", 'sp]f', 'img', 'Mp) , MarTAy', 'T[) , Mdart VY', 'pt t pr t6', 'self', 'img', 'Mp) , MarT,y)', 'T[) . ndart VY', 'tnr +4n1', '(V}-thrs hnld(tlurrt _', '155,', '(V} A IMRI S', 'M]unhy']
+2026-07-08 11:07:39,694 - INFO - OCR text: :PF sc nnet pY MAT DEMO WINOOWS CR MONITORING APp DESHGN pt t'pr t6 sp]f img Mp) , MarTAy T[) , Mdart VY pt t pr t6 self img Mp) , MarT,y) T[) . ndart VY tnr +4n1 (V}-thrs hnld(tlurrt _ 155, (V} A IMR
+2026-07-08 11:07:39,694 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide']
+2026-07-08 11:07:41,803 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:07:43,854 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:07:46,141 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:07:48,078 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:08:08,667 - INFO - OCR words: ['(XPLORFR', 'scanner py M', 'St cme py', 'sctnnet py', 'CHAT', 'DEMO', 'Ia ', 'WINDOWS OCR MONITORING APP DESIGN', "cde'f", 'prepr o( e55(', 'self ', 'np . ndarTay)', 'np . ndarray', 'pr epr 0( *5 $', '(self', 'img', 'np.ndarTay)', 'np .ndarray', 'oSspts', 'tnresh']
+2026-07-08 11:08:08,668 - INFO - OCR text: (XPLORFR scanner py M St cme py sctnnet py CHAT DEMO Ia  WINDOWS OCR MONITORING APP DESIGN cde'f prepr o( e55( self  np . ndarTay) np . ndarray pr epr 0( *5 $ (self img np.ndarTay) np .ndarray oSspts 
+2026-07-08 11:08:08,668 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide']
+2026-07-08 11:08:10,972 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:08:13,043 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:08:14,915 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:08:17,259 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:08:30,185 - INFO - OCR words: ['MTsw', 'LYON', 'Qot', 'MsI2026-VangPhtMha', 'Nc02026', 'LALEpomtWN', '1z 0', '4z', 'LYON', '3250', '2.51_', 'LCSm', 'LCPm1', 'IIDC JB', 'LYON', 'Lyo ', "'s", '06', '07-3', 'PTCH211)']
+2026-07-08 11:08:30,185 - INFO - OCR text: MTsw LYON Qot MsI2026-VangPhtMha Nc02026 LALEpomtWN 1z 0 4z LYON 3250 2.51_ LCSm LCPm1 IIDC JB LYON Lyo  's 06 07-3 PTCH211) 69 04 4 KL 3m 92 4 C RIOT M 3@o GAMES A   Mor Vdkokhtc Ioulibe
+2026-07-08 11:08:30,185 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide']
+2026-07-08 11:08:32,914 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:08:36,337 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:08:39,665 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:08:42,901 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:08:55,564 - INFO - OCR words: ['MTsw', 'VYON', 'GwT1', 'MSI 2026-VongPhan Math Noty0a.07.2026', 'LoLEpomtW', 'J1i', 'LYON', '315I', '1 0 1', 'TSW', 'Lcsm', 'lCPm1', '9m', 'IKwBr', 'YON', '%', '3', 'PatCH 2412', '3', '4']
+2026-07-08 11:08:55,564 - INFO - OCR text: MTsw VYON GwT1 MSI 2026-VongPhan Math Noty0a.07.2026 LoLEpomtW J1i LYON 315I 1 0 1 TSW Lcsm lCPm1 9m IKwBr YON % 3 PatCH 2412 3 4 044 9 R 0 V o1 QPPO M   Mor _ Vidkokhtc Youlube %s
+2026-07-08 11:08:55,564 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide']
+2026-07-08 11:08:58,775 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:09:02,252 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:09:05,254 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:09:08,704 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:09:27,317 - INFO - OCR words: ['gci_discussion (Channel)', 'Par', 'uslonzed ale', 'M (IFST) Test tmal', 'vuniallan', 'opilcet', "(3}( feale Inrhivirlual (joeal pIa'", 'P 2G(I', 'DF SIGN', 'Figma', 'Unlitled', 'Figma', 'Ask Gemini', 'app slackcomn/client/TOSOOQWZGTCICOAQSSIIKF G', '0 0 =', 'SedhAeccnttBetne Gnypic', 'Pacificwide Business Group Inc', '{3}', 'gci_discussion', 'Ebr ?   60 ~ 0 Q :']
+2026-07-08 11:09:27,319 - INFO - OCR text: gci_discussion (Channel) Par uslonzed ale M (IFST) Test tmal vuniallan opilcet (3}( feale Inrhivirlual (joeal pIa' P 2G(I DF SIGN Figma Unlitled Figma Ask Gemini app slackcomn/client/TOSOOQWZGTCICOAQS
+2026-07-08 11:09:27,320 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide']
+2026-07-08 11:09:29,952 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:09:32,189 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:09:34,410 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:09:37,049 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:09:49,240 - INFO - OCR words: ['Spidey Bot', '0 ! C -', 'X', 'Secorn', 'Li', 'Ool', 'Or', '3', 'Ia "t', 'Ln', 'Lat', "'[t", '\'"', '"11', '01', 'y', '4', 'HF41', "'( 9 <", 'v:']
+2026-07-08 11:09:49,240 - INFO - OCR text: Spidey Bot 0 ! C - X Secorn Li Ool Or 3 Ia "t Ln Lat '[t '" "11 01 y 4 HF41 '( 9 < v: 7 0@ 211.
+2026-07-08 11:09:49,240 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide']
+2026-07-08 11:09:51,921 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:09:54,142 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:09:56,506 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:09:58,576 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:10:08,878 - INFO - OCR words: ['chu cua Sui', 'Miy chu cua Sui', 'muisic', 'Keyward: Legendary', 'Compubat', '2020- 07-08111.09.49 DESKTCP_AFKOZOK', 'mulslc', 'Kqum', 'Keyword Found', 'Keyward: Secret', 'Mmc', 'Computor', '2026 07-08T11.09.52 DESKTOP-4FKO3OK', '8', 'Keyword Found', 'Keyward: Mythic', 'Mma', 'Computer', '2026-07-08111.09.54 DESKTOP-4FKO3OK', 'Not Tu Day']
+2026-07-08 11:10:08,879 - INFO - OCR text: chu cua Sui Miy chu cua Sui muisic Keyward: Legendary Compubat 2020- 07-08111.09.49 DESKTCP_AFKOZOK mulslc Kqum Keyword Found Keyward: Secret Mmc Computor 2026 07-08T11.09.52 DESKTOP-4FKO3OK 8 Keyword
+2026-07-08 11:10:08,879 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic']
+2026-07-08 11:10:09,748 - INFO - Scanner stopped
+2026-07-08 11:10:10,924 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:10:13,271 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:10:15,340 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:12:51,431 - INFO - Scanner started
+2026-07-08 11:12:51,496 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 11:12:51,500 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 11:12:51,620 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 11:13:09,979 - INFO - OCR words: ['Tutorbl', 'Updata Lop', 'vomailamvY1111', '12,056,026 Rolls', 'goneandforgottenx?', '9,599,601 Rolls', 'SumJner Event', 'Endsn 28d 13n 47m', 'SkythunderzAlt', '7,355,702 Rolls', 'MONGamingYTVN', '9', 'CARDS: 6', '6,354,307 Rolls', 'woeudjak25', 'You lost on Floor 2', '4,990,369 Rolls', 'Eternaln', 'Dick', 'ITeMS']
+2026-07-08 11:13:09,981 - INFO - OCR text: Tutorbl Updata Lop vomailamvY1111 12,056,026 Rolls goneandforgottenx? 9,599,601 Rolls SumJner Event Endsn 28d 13n 47m SkythunderzAlt 7,355,702 Rolls MONGamingYTVN 9 CARDS: 6 6,354,307 Rolls woeudjak25
+2026-07-08 11:13:09,981 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide', 'You lost on Floor']
+2026-07-08 11:13:13,175 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:13:16,419 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:13:19,588 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:13:22,993 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:13:26,481 - INFO - Keyword You lost on Floor detected; discord send=True
+2026-07-08 11:13:37,436 - INFO - OCR words: ['Updott Lop', 'Spidey Bot (#muisic, Kenh dam thoai)', 'vomailanvY11I1', 'rard', 'ound Keyword: Pacificwide', '12,086,224 Rolls', 'SHIFT', 'goneandforgottenx?', '9,599,012 Aokls', 'suner Event', 'Ends6 28d 13h1 46mn1', 'SkythunderzAlt', ',355,892 Rolly', 'MONGamingYTVN', 'CARDS: 6', '6,354,439 Rolls', 'woeudiak25', 'You lost on Floor 2', '4,998,390 Rolls', 'Eternaln']
+2026-07-08 11:13:37,437 - INFO - OCR text: Updott Lop Spidey Bot (#muisic, Kenh dam thoai) vomailanvY11I1 rard ound Keyword: Pacificwide 12,086,224 Rolls SHIFT goneandforgottenx? 9,599,012 Aokls suner Event Ends6 28d 13h1 46mn1 SkythunderzAlt 
+2026-07-08 11:13:37,437 - INFO - Keyword matches found: ['Legendary', 'Secret', 'Mythic', 'Pacificwide', 'You lost on Floor']
+2026-07-08 11:13:37,536 - INFO - Scanner stopped
+2026-07-08 11:13:41,051 - INFO - Keyword Legendary detected; discord send=True
+2026-07-08 11:13:45,244 - INFO - Keyword Secret detected; discord send=True
+2026-07-08 11:13:48,723 - INFO - Keyword Mythic detected; discord send=True
+2026-07-08 11:13:52,550 - INFO - Keyword Pacificwide detected; discord send=True
+2026-07-08 11:13:56,382 - INFO - Keyword You lost on Floor detected; discord send=True
+2026-07-08 11:14:42,232 - INFO - Scanner started
+2026-07-08 11:14:42,282 - INFO - Capture region: {'left': 0, 'top': 0, 'width': 2560, 'height': 1600}
+2026-07-08 11:14:42,282 - INFO - Image shape: (1600, 2560, 3)
+2026-07-08 11:14:42,398 - INFO - Debug capture saved to: D:\Demo\logs\debug_capture_0.png
+2026-07-08 11:14:56,655 - INFO - OCR words: ['Tutorbl', 'Updata Loq', 'vuinuicivym', '12,056,641 Rolls', 'goneandforgottenx3', '9,600,091 Rolls', 'Sum er Event', 'Endstn 28d', '4sm', 'SkythunderzAlt', '7,356,132 Rolls', '"', 'MONGamingYTVN', '7', 'Z', '6,354,723 Rolls', 'E', '7', '~', 'Autod']
+2026-07-08 11:14:56,655 - INFO - OCR text: Tutorbl Updata Loq vuinuicivym 12,056,641 Rolls goneandforgottenx3 9,600,091 Rolls Sum er Event Endstn 28d 4sm SkythunderzAlt 7,356,132 Rolls " MONGamingYTVN 7 Z 6,354,723 Rolls E 7 ~ Autod VCyw Nail 
+2026-07-08 11:14:56,655 - INFO - Keyword matches found: ['You lost on Floor']
+2026-07-08 11:15:00,522 - INFO - Keyword You lost on Floor detected; discord send=True
+2026-07-08 11:15:15,042 - INFO - OCR words: ['Tutoriol', 'Update Lop', 'vomnilanwvmm', '12,056,754 Rolls', 'goneandforgottenx3', '9,600,165 Aolly', 'sunter Event', 'Ends6 23d 13h1 45m1', 'SkythunderzAlt', '5356,196 Rolls', 'MONGamingYTVN', 'CARDS: 32', '6,354,797 Rolls', 'wcoma;alos', 'You lost on Floor 6 _', '4,990,473 Rolls', 'X16', 'Eternaln', 'Drcx', 'ITEMS']
+2026-07-08 11:15:15,043 - INFO - OCR text: Tutoriol Update Lop vomnilanwvmm 12,056,754 Rolls goneandforgottenx3 9,600,165 Aolly sunter Event Ends6 23d 13h1 45m1 SkythunderzAlt 5356,196 Rolls MONGamingYTVN CARDS: 32 6,354,797 Rolls wcoma;alos Y
+2026-07-08 11:15:15,043 - INFO - Keyword matches found: ['You lost on Floor']
+2026-07-08 11:15:18,500 - INFO - Keyword You lost on Floor detected; discord send=True
+2026-07-08 11:15:31,879 - INFO - OCR words: ['Tutorbl', 'Update Lop', 'Forfeit', 'suntrer Event', 'Ends tn23d 13n1 4m1', 'CARDS: 32', 'You lost on Floor 6 _', "'tov", 'X16', 'Dicx', 'ITems', 'tezZere', '16O', '1/45', '15', 'J1O', 'OrsTs', 'WorLdS', 'stort', 'AADS']
+2026-07-08 11:15:31,880 - INFO - OCR text: Tutorbl Update Lop Forfeit suntrer Event Ends tn23d 13n1 4m1 CARDS: 32 You lost on Floor 6 _ 'tov X16 Dicx ITems tezZere 16O 1/45 15 J1O OrsTs WorLdS stort AADS cg 04TTLeS SETTLNGs [Lucky Fever ] 125X
+2026-07-08 11:15:31,880 - INFO - Keyword matches found: ['You lost on Floor']
+2026-07-08 11:15:35,645 - INFO - Keyword You lost on Floor detected; discord send=True
+2026-07-08 11:15:45,740 - INFO - Scanner stopped
+2026-07-08 11:15:46,646 - INFO - OCR words: ['Tutorbl', 'Updata Log', 'Forfeit', 'Summr Event', 'Ends in 23d 13h 44m', '8', '2', 'Ice Sculptor', '247', 'ZAutod', 'DECK', 'Mems', 'Absolute', 'Kere', 'QrstS', 'WorLds', 'IceGeysed', 'Teas', 'STorE', 'Rads']
+2026-07-08 11:15:46,647 - INFO - OCR text: Tutorbl Updata Log Forfeit Summr Event Ends in 23d 13h 44m 8 2 Ice Sculptor 247 ZAutod DECK Mems Absolute Kere QrstS WorLds IceGeysed Teas STorE Rads @ entry ireezetheenemy rrease theen Gor2turas I? l
+2026-07-08 11:15:46,647 - INFO - Keyword matches found: ['You lost on Floor']
+2026-07-08 11:15:49,636 - INFO - Keyword You lost on Floor detected; discord send=True
